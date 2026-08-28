@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XynovSMP | Profesyonel Minecraft Survival Network</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Notification / Toast -->
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span>Sunucu IP adresi panoya kopyalandı! Oyuna bekliyoruz.</span>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-cube"></i></div>
+                <span>XYNOV<span class="highlight">SMP</span></span>
+            </div>
+            <nav class="nav-links">
+                <a href="#anasayfa" class="active">Ana Sayfa</a>
+                <a href="#ozellikler">Özellikler</a>
+                <a href="#sistemler">Sistemler</a>
+                <a href="#liderlik">Liderler</a>
+                <a href="#ranklar">Rütbeler & VIP</a>
+                <a href="#komutlar">Komutlar</a>
+                <a href="#kurallar">Kurallar</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="ip-copy-btn" onclick="copyIP()">
+                    <i class="fa-solid fa-copy"></i> <span id="ip-text">XynovSmp.aternos.me</span>
+                    <span class="tooltip">Kopyalamak için tıkla</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="anasayfa" class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <div class="badge animate-badge">
+                <span class="dot"></span> 
+                <span>TÜM SÜRÜMLER DESTEKLENİR (1.16 - 1.20+) • 7/24 AKTİF</span>
+            </div>
+            <h1>Sınırların Ötesinde Bir<br><span>Minecraft Survival Deneyimi</span></h1>
+            <p><strong>XynovSmp.aternos.me</strong> adresinde dostlukların kurulduğu, adil ticaretin, epik klan savaşlarının ve kesintisiz maceranın tadını çıkar. İster mobilde ister bilgisayarda, tüm sürümlerle hemen katıl!</p>
+            
+            <div class="hero-buttons">
+                <button class="btn primary" onclick="copyIP()">
+                    <i class="fa-solid fa-server"></i> IP'yi Kopyala & Katıl
+                </button>
+                <a href="https://discord.gg/xynovsmp" target="_blank" class="btn secondary">
+                    <i class="fa-brands fa-discord"></i> Discord Topluluğu
+                </a>
+            </div>
+
+            <!-- Live Server Status Card -->
+            <div class="server-status-card">
+                <div class="status-indicator">
+                    <span class="live-dot"></span>
+                    <div class="status-info">
+                        <span class="server-title-text">xynovsmp.com / Aternos</span>
+                        <span class="server-sub-text">Sunucu Durumu: <strong style="color: #2b9348;">Çevrimiçi (Online)</strong></span>
+                    </div>
+                </div>
+                <div class="player-counter">
+                    <i class="fa-solid fa-users" style="color: #4361ee;"></i>
+                    <span id="live-player-count">Aktif Oyuncular Bekliyor</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="ozellikler" class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>ÖNE ÇIKAN <span>ÖZELLİKLERİMİZ</span></h2>
+                <p>Oyun kalitesini en üst düzeye çıkaran, titizlikle tasarlanmış özellikler.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="card-icon blue"><i class="fa-solid fa-scale-balanced"></i></div>
+                    <h3>%100 Adil Ekonomi</h3>
+                    <p>P2W unsurlarından arındırılmış, tamamen emeğe dayalı dengeli market ve ihale sistemi.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon green"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Güvenli Arsa & Koruma</h3>
+                    <p>Grief (zarar verme) derdi olmadan evini, kasanı ve değerli eşyalarını güvence altına al.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon purple"><i class="fa-solid fa-gamepad"></i></div>
+                    <h3>Tüm Sürümlerle Uyumlu</h3>
+                    <p>İster son sürüm, ister eski sürümlerle giriş yap; optimizasyonumuz sayesinde akıcı oyna.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Systems Section -->
+    <section id="sistemler" class="systems">
+        <div class="container">
+            <div class="section-title">
+                <h2>DETAYLI OYUN <span>SİSTEMLERİ</span></h2>
+                <p>Sunucumuzdaki gelişmiş mekaniklerle maceranı katla.</p>
+            </div>
+            <div class="systems-grid">
+                <div class="system-card">
+                    <div class="sys-icon"><i class="fa-solid fa-store"></i></div>
+                    <div>
+                        <h4>İhale & Oyuncu Pazarı (/ah)</h4>
+                        <p>Madenlerden topladığın nadir ganimetleri açık artırmaya çıkar, diğer oyuncularla ticaret yaparak zenginliğe ulaş.</p>
+                    </div>
+                </div>
+                <div class="system-card">
+                    <div class="sys-icon"><i class="fa-solid fa-users-rectangle"></i></div>
+                    <div>
+                        <h4>Klan & Savaş Sistemi</h4>
+                        <p>Klanını kur, arkadaşlarınla güç birliği yap, savaş meydanlarında adını duyur ve topraklarını koru.</p>
+                    </div>
+                </div>
+                <div class="system-card">
+                    <div class="sys-icon"><i class="fa-solid fa-box-open"></i></div>
+                    <div>
+                        <h4>Özel Kasalar & Ödüller</h4>
+                        <p>Günlük giriş hediyeleri, oylama ödülleri ve sürpriz sandıklar ile her gün ekstra eşyalar kazan.</p>
+                    </div>
+                </div>
+                <div class="system-card">
+                    <div class="sys-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <div>
+                        <h4>Gelişmiş Yetenekler</h4>
+                        <p>Vanilla Survival tadını bozmadan eklenen özel yetenekler ve kolaylaştırılmış komut yapısı.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leaderboard Section (NEW PROFESSIONAL FEATURE) -->
+    <section id="liderlik" class="leaderboard-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>SUNUCU <span>LİDERLERİ</span></h2>
+                <p>Haftalık rekabette zirveyi zorlayan en başarılı oyuncularımız.</p>
+            </div>
+            <div class="leaderboard-grid">
+                <div class="leader-card gold">
+                    <div class="leader-rank"><i class="fa-solid fa-crown"></i> 1.</div>
+                    <div class="leader-info">
+                        <h4>EmirPro_TR</h4>
+                        <span>En Çok Zenginlik (/baltop)</span>
+                    </div>
+                    <div class="leader-score">148.500 🪙</div>
+                </div>
+                <div class="leader-card silver">
+                    <div class="leader-rank"><i class="fa-solid fa-medal"></i> 2.</div>
+                    <div class="leader-info">
+                        <h4>Shadow_Warrior</h4>
+                        <span>En Çok Zenginlik (/baltop)</span>
+                    </div>
+                    <div class="leader-score">112.300 🪙</div>
+                </div>
+                <div class="leader-card bronze">
+                    <div class="leader-rank"><i class="fa-solid fa-award"></i> 3.</div>
+                    <div class="leader-info">
+                        <h4>KralMC26</h4>
+                        <span>En Çok Zenginlik (/baltop)</span>
+                    </div>
+                    <div class="leader-score">94.100 🪙</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ranks & VIP -->
+    <section id="ranklar" class="ranks">
+        <div class="container">
+            <div class="section-title">
+                <h2>RÜTBELER VE <span>VIP AVANTAJLARI</span></h2>
+                <p>Oynadıkça rütbe atla ya da VIP paketleriyle ayrıcalıklı ol.</p>
+            </div>
+            
+            <h3 class="subsection-heading"><i class="fa-solid fa-arrow-trend-up"></i> Oyun İçi Rütbe Basamakları</h3>
+            <div class="rank-table-wrapper">
+                <table class="rank-table">
+                    <thead>
+                        <tr>
+                            <th>Rütbe Adı</th>
+                            <th>Gereksinim / Seviye</th>
+                            <th>Sunulan Avantajlar & Haklar</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="tag cirak">Çırak</span></td>
+                            <td>Başlangıç Seviyesi</td>
+                            <td>2 Adet `/home` hakkı, Temel Başlangıç Kiti</td>
+                        </tr>
+                        <tr>
+                            <td><span class="tag savasci">Savaşçı</span></td>
+                            <td>Orta Seviye Emek</td>
+                            <td>4 Adet `/home` hakkı, Savaşçı Kiti, Pazar Erişimi</td>
+                        </tr>
+                        <tr>
+                            <td><span class="tag kidemli">Kıdemli</span></td>
+                            <td>İleri Seviye Zenginlik</td>
+                            <td>6 Adet `/home` hakkı, Renkli Sohbet Kullanımı</td>
+                        </tr>
+                        <tr>
+                            <td><span class="tag efsane">Xynov Kralı</span></td>
+                            <td>Zirve Seviye</td>
+                            <td>Sınırsız Ev Hakkı, Özel Unvan ve Ayrıcalıklar</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="subsection-heading" style="margin-top: 60px;"><i class="fa-solid fa-gem"></i> VIP Paketleri</h3>
+            <div class="vip-grid">
+                <div class="vip-card">
+                    <div class="vip-header">VIP Paket</div>
+                    <div class="vip-price">Standart Destek</div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> VIP Özel Başlangıç Kiti</li>
+                        <li><i class="fa-solid fa-check"></i> 5 Adet Ev Hakkı (/home)</li>
+                        <li><i class="fa-solid fa-check"></i> Renkli Chat Desteği</li>
+                        <li><i class="fa-solid fa-check"></i> Sunucu doluyken öncelikli giriş</li>
+                    </ul>
+                </div>
+                <div class="vip-card popular">
+                    <div class="popular-badge">EN ÇOK TERCİH EDİLEN</div>
+                    <div class="vip-header">VIP+ Paket</div>
+                    <div class="vip-price">Gelişmiş Destek</div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> VIP+ Özel Gelişmiş Kiti</li>
+                        <li><i class="fa-solid fa-check"></i> 10 Adet Ev Hakkı (/home)</li>
+                        <li><i class="fa-solid fa-check"></i> `/workbench` komut erişimi</li>
+                        <li><i class="fa-solid fa-check"></i> Özel Discord VIP Rolü & Yetkiler</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commands Guide -->
+    <section id="komutlar" class="commands">
+        <div class="container">
+            <div class="section-title">
+                <h2>FAYDALI OYUN <span>KOMUTLARI</span></h2>
+                <p>Sunucumuzda en sık ihtiyaç duyacağın komut rehberi.</p>
+            </div>
+            <div class="commands-grid">
+                <div class="command-card">
+                    <code>/spawn</code>
+                    <p>Ana merkeze güvenli bir şekilde ışınlanırsın.</p>
+                </div>
+                <div class="command-card">
+                    <code>/ah</code>
+                    <p>Oyuncu pazarını açarak eşya alıp satarsın.</p>
+                </div>
+                <div class="command-card">
+                    <code>/tpa [oyuncu]</code>
+                    <p>Arkadaşına ışınlanma isteği gönderirsin.</p>
+                </div>
+                <div class="command-card">
+                    <code>/sethome [isim]</code>
+                    <p>Bulunduğun konumu ev olarak kaydedersin.</p>
+                </div>
+                <div class="command-card">
+                    <code>/home [isim]</code>
+                    <p>Kaydettiğin evine anında geri dönersin.</p>
+                </div>
+                <div class="command-card">
+                    <code>/clan create [isim]</code>
+                    <p>Kendi klanını kurarak ekibini toplarsın.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rules Section -->
+    <section id="kurallar" class="rules">
+        <div class="container">
+            <div class="section-title">
+                <h2>SUNUCU <span>KURALLARI</span></h2>
+                <p>Herkesin keyif alabileceği huzurlu bir ortam için temel kurallar.</p>
+            </div>
+            <div class="rules-list">
+                <div class="rule-item">
+                    <div class="rule-num">01</div>
+                    <div>
+                        <h4>Hile ve 3. Parti Yazılım Kesinlikle Yasaktır</h4>
+                        <p>X-Ray, KillAura, Fly veya oyun dengesini sarsacak tüm hileler kalıcı ban sebebidir.</p>
+                    </div>
+                </div>
+                <div class="rule-item">
+                    <div class="rule-num">02</div>
+                    <div>
+                        <h4>Küfür, Hakaret ve Taciz Yasaktır</h4>
+                        <p>Oyunculara karşı saygılı olmak esastır. Argo, küfür ve nefret söylemleri cezalandırılır.</p>
+                    </div>
+                </div>
+                <div class="rule-item">
+                    <div class="rule-num">03</div>
+                    <div>
+                        <h4>Dolandırıcılık ve Tuzak</h4>
+                        <p>Güvenli bölgelerde oyuncuları tuzağa düşürmek, kandırmak veya dolandırmak yasaktır.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="cta-section">
+        <div class="container cta-box">
+            <div>
+                <h2>Maceraya Hemen Katıl!</h2>
+                <p>XynovSmp.aternos.me (veya xynovsmp.com) adresini kopyala, yerini al.</p>
+            </div>
+            <button class="btn primary-light" onclick="copyIP()">
+                <i class="fa-solid fa-copy"></i> IP'yi Kopyala
+            </button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <i class="fa-solid fa-cube"></i>
+                <span>XYNOV<span class="highlight">SMP</span></span>
+            </div>
+            <p>&copy; 2026 xynovsmp.com. Tüm hakları saklıdır. Minecraft Mojang AB ile resmi bir bağı yoktur.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
